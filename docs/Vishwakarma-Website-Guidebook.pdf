@@ -1,0 +1,419 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 4 0 R 6 0 R 8 0 R 10 0 R ] /Count 4 >>
+endobj
+3 0 obj
+<< /Length 2320 >>
+stream
+BT
+/F1 11 Tf
+48 784 Td
+(VISHWAKARMA PHARMACEUTICAL ECOMMERCE) Tj
+0 -15 Td
+(STEP BY STEP GUIDEBOOK) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Website:) Tj
+0 -15 Td
+(https://vishwakarma-pharmaceutical-ecommerc.vercel.app/) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(INTRODUCTION) Tj
+0 -15 Td
+(This website is a frontend demo for a pharmaceutical ecommerce system.) Tj
+0 -15 Td
+(It includes both customer-side and admin-side flows. Data is stored in) Tj
+0 -15 Td
+(browser local storage, so your actions update the site immediately.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(IMPORTANT NOTES) Tj
+0 -15 Td
+(- Customer and admin screens use the same live demo state.) Tj
+0 -15 Td
+(- Orders, products, prescriptions, and payments update instantly.) Tj
+0 -15 Td
+(- If the demo data becomes messy, clear local storage and reload.) Tj
+0 -15 Td
+(- Admin pages are available by direct URL because the admin navbar link) Tj
+0 -15 Td
+(  is currently hidden.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(MAIN CUSTOMER ROUTES) Tj
+0 -15 Td
+(- /                  Home page) Tj
+0 -15 Td
+(- /about             About page) Tj
+0 -15 Td
+(- /products          Product catalogue) Tj
+0 -15 Td
+(- /contact           Contact page) Tj
+0 -15 Td
+(- /cart              Shopping cart) Tj
+0 -15 Td
+(- /checkout          Checkout page) Tj
+0 -15 Td
+(- /address           Address step) Tj
+0 -15 Td
+(- /prescription      Prescription upload step) Tj
+0 -15 Td
+(- /payment           Payment page) Tj
+0 -15 Td
+(- /my-profile        Customer profile) Tj
+0 -15 Td
+(- /my-orders         Customer orders) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 1: OPEN THE HOMEPAGE) Tj
+0 -15 Td
+(1. Visit the website home page.) Tj
+0 -15 Td
+(2. Review the featured sections and highlighted products.) Tj
+0 -15 Td
+(3. Click "Browse Products" to move into the catalogue.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 2: BROWSE PRODUCTS) Tj
+0 -15 Td
+(1. Open /products.) Tj
+0 -15 Td
+(2. Use the search box to find medicines by name or code.) Tj
+0 -15 Td
+(3. Use category filters to narrow the list.) Tj
+0 -15 Td
+(4. Click a product card to open product details.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 3: REVIEW PRODUCT DETAILS) Tj
+0 -15 Td
+(1. Check the product name, category, bottle size, stock, and price.) Tj
+0 -15 Td
+(2. Look at whether the product needs a prescription.) Tj
+0 -15 Td
+(3. Click Add to Cart if the customer wants to continue.) Tj
+0 -15 Td
+() Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 11 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 2316 >>
+stream
+BT
+/F1 11 Tf
+48 784 Td
+(STEP 4: MANAGE THE CART) Tj
+0 -15 Td
+(1. Open /cart from the top-right cart button.) Tj
+0 -15 Td
+(2. Review all selected items.) Tj
+0 -15 Td
+(3. Update quantities or remove items if needed.) Tj
+0 -15 Td
+(4. Click the checkout action to continue.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 5: CHECKOUT) Tj
+0 -15 Td
+(1. On /checkout, verify the order overview and total.) Tj
+0 -15 Td
+(2. The site checks if any product requires a prescription.) Tj
+0 -15 Td
+(3. Click Continue to move to the address step.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 6: ADDRESS SELECTION) Tj
+0 -15 Td
+(1. Enter the delivery address information.) Tj
+0 -15 Td
+(2. Continue to the next step.) Tj
+0 -15 Td
+(3. The app creates the order from the cart data.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 7A: FLOW WITHOUT PRESCRIPTION) Tj
+0 -15 Td
+(1. If the selected medicines do not require a prescription, the order) Tj
+0 -15 Td
+(   moves toward payment.) Tj
+0 -15 Td
+(2. Open the payment page from the order flow.) Tj
+0 -15 Td
+(3. Select a payment method and complete the order.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(STEP 7B: FLOW WITH PRESCRIPTION) Tj
+0 -15 Td
+(1. If at least one item requires a prescription, open the upload step.) Tj
+0 -15 Td
+(2. Choose a PDF or image file.) Tj
+0 -15 Td
+(3. Click Submit for Approval.) Tj
+0 -15 Td
+(4. The order status becomes Pending Approval.) Tj
+0 -15 Td
+(5. Payment remains locked until admin approval is completed.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(LOGIN AND SIGNUP) Tj
+0 -15 Td
+(1. Open /login to activate a customer session.) Tj
+0 -15 Td
+(2. Enter name and email, then click Login.) Tj
+0 -15 Td
+(3. Open /signup if you want to create a new demo account.) Tj
+0 -15 Td
+(4. After login, use the account dropdown for My Profile and My Orders.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(MY ORDERS PAGE) Tj
+0 -15 Td
+(The /my-orders page is where the customer tracks orders.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(AVAILABLE ORDER ACTIONS) Tj
+0 -15 Td
+(- Details: open full order details) Tj
+0 -15 Td
+(- Invoice: print a demo invoice) Tj
+0 -15 Td
+(- Upload Prescription: shown when required) Tj
+0 -15 Td
+(- Proceed to Payment: shown when payment is allowed) Tj
+0 -15 Td
+(- Cancel: available for unpaid and unfulfilled orders) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ORDER STATUS GUIDE) Tj
+0 -15 Td
+(- Pending Prescription: prescription must be uploaded) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 11 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2225 >>
+stream
+BT
+/F1 11 Tf
+48 784 Td
+(- Pending Approval: waiting for admin review) Tj
+0 -15 Td
+(- Approved: admin approved the prescription) Tj
+0 -15 Td
+(- Awaiting Payment: ready for payment) Tj
+0 -15 Td
+(- Paid: payment completed) Tj
+0 -15 Td
+(- Cancelled: order cancelled or rejected) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PAYMENT FLOW) Tj
+0 -15 Td
+(1. Open /payment from an approved or payment-ready order.) Tj
+0 -15 Td
+(2. Select one payment method:) Tj
+0 -15 Td
+(   - UPI) Tj
+0 -15 Td
+(   - Card) Tj
+0 -15 Td
+(   - Cash) Tj
+0 -15 Td
+(   - Net Banking) Tj
+0 -15 Td
+(3. Click the payment button.) Tj
+0 -15 Td
+(4. The app records the payment and marks the order as paid.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN ROUTES) Tj
+0 -15 Td
+(- /admin or /admin/dashboard   Dashboard overview) Tj
+0 -15 Td
+(- /admin/products              Product management) Tj
+0 -15 Td
+(- /admin/add-product           Add a new product) Tj
+0 -15 Td
+(- /admin/orders                Order monitoring) Tj
+0 -15 Td
+(- /admin/prescriptions         Prescription approval) Tj
+0 -15 Td
+(- /admin/payments              Payment list) Tj
+0 -15 Td
+(- /admin/stock                 Stock management) Tj
+0 -15 Td
+(- /admin/customers             Customer records) Tj
+0 -15 Td
+(- /admin/reports               Summary reports) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN DASHBOARD) Tj
+0 -15 Td
+(The dashboard shows counts for orders, pending prescriptions, products,) Tj
+0 -15 Td
+(customers, and payments. It is the main summary screen.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN PRESCRIPTION APPROVAL) Tj
+0 -15 Td
+(1. Open /admin/prescriptions.) Tj
+0 -15 Td
+(2. Review uploaded prescription entries.) Tj
+0 -15 Td
+(3. Click Approve to unlock customer payment.) Tj
+0 -15 Td
+(4. Click Reject to stop the order.) Tj
+0 -15 Td
+(5. The customer order status updates immediately.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN PRODUCT MANAGEMENT) Tj
+0 -15 Td
+(1. Open /admin/products.) Tj
+0 -15 Td
+(2. Use Edit to update product data.) Tj
+0 -15 Td
+(3. Use Delete to remove a product from the catalogue.) Tj
+0 -15 Td
+(4. Open /admin/add-product to create a new product.) Tj
+0 -15 Td
+(5. Product changes appear instantly in customer pages.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN STOCK MANAGEMENT) Tj
+0 -15 Td
+(1. Open /admin/stock.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 11 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1685 >>
+stream
+BT
+/F1 11 Tf
+48 784 Td
+(2. Review low-stock alerts.) Tj
+0 -15 Td
+(3. Enter the updated quantity.) Tj
+0 -15 Td
+(4. Click Update Stock to save the new value.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(ADMIN REPORTS) Tj
+0 -15 Td
+(The reports page shows summary values for:) Tj
+0 -15 Td
+(- Revenue) Tj
+0 -15 Td
+(- Total orders) Tj
+0 -15 Td
+(- Inventory units) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(RECOMMENDED LIVE DEMO SCRIPT) Tj
+0 -15 Td
+(1. Start on the home page.) Tj
+0 -15 Td
+(2. Go to /products and add items to cart.) Tj
+0 -15 Td
+(3. Include one prescription-required product.) Tj
+0 -15 Td
+(4. Complete checkout and upload a prescription.) Tj
+0 -15 Td
+(5. Show /my-orders and explain why payment is locked.) Tj
+0 -15 Td
+(6. Open /admin/prescriptions and approve the upload.) Tj
+0 -15 Td
+(7. Return to the customer order and complete payment.) Tj
+0 -15 Td
+(8. Finish on the dashboard or reports page to show updates.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(TROUBLESHOOTING) Tj
+0 -15 Td
+(- If a direct URL shows 404 on deployment, confirm SPA rewrites exist.) Tj
+0 -15 Td
+(- If payment is disabled, the order likely still needs approval.) Tj
+0 -15 Td
+(- If My Orders is empty, login first and create an order.) Tj
+0 -15 Td
+(- If data looks wrong, clear local storage and reload the app.) Tj
+0 -15 Td
+(- If the admin area is not visible in the navbar, open admin URLs) Tj
+0 -15 Td
+(  manually in the browser address bar.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(SUMMARY) Tj
+0 -15 Td
+(The best way to work on this site is to treat it as one connected demo:) Tj
+0 -15 Td
+(customer actions create data, and admin actions complete the flow.) Tj
+0 -15 Td
+(This makes it useful for presentations, testing, and process walkthroughs.) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 11 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000010 00000 n 
+0000000062 00000 n 
+0000000143 00000 n 
+0000002518 00000 n 
+0000002648 00000 n 
+0000005019 00000 n 
+0000005149 00000 n 
+0000007429 00000 n 
+0000007559 00000 n 
+0000009299 00000 n 
+0000009430 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+9504
+%%EOF

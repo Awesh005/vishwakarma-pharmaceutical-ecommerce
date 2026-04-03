@@ -1,0 +1,173 @@
+﻿VISHWAKARMA PHARMACEUTICAL ECOMMERCE
+STEP BY STEP GUIDEBOOK
+
+Website:
+https://vishwakarma-pharmaceutical-ecommerc.vercel.app/
+
+INTRODUCTION
+This website is a frontend demo for a pharmaceutical ecommerce system.
+It includes both customer-side and admin-side flows. Data is stored in
+browser local storage, so your actions update the site immediately.
+
+IMPORTANT NOTES
+- Customer and admin screens use the same live demo state.
+- Orders, products, prescriptions, and payments update instantly.
+- If the demo data becomes messy, clear local storage and reload.
+- Admin pages are available by direct URL because the admin navbar link
+  is currently hidden.
+
+MAIN CUSTOMER ROUTES
+- /                  Home page
+- /about             About page
+- /products          Product catalogue
+- /contact           Contact page
+- /cart              Shopping cart
+- /checkout          Checkout page
+- /address           Address step
+- /prescription      Prescription upload step
+- /payment           Payment page
+- /my-profile        Customer profile
+- /my-orders         Customer orders
+
+STEP 1: OPEN THE HOMEPAGE
+1. Visit the website home page.
+2. Review the featured sections and highlighted products.
+3. Click "Browse Products" to move into the catalogue.
+
+STEP 2: BROWSE PRODUCTS
+1. Open /products.
+2. Use the search box to find medicines by name or code.
+3. Use category filters to narrow the list.
+4. Click a product card to open product details.
+
+STEP 3: REVIEW PRODUCT DETAILS
+1. Check the product name, category, bottle size, stock, and price.
+2. Look at whether the product needs a prescription.
+3. Click Add to Cart if the customer wants to continue.
+
+STEP 4: MANAGE THE CART
+1. Open /cart from the top-right cart button.
+2. Review all selected items.
+3. Update quantities or remove items if needed.
+4. Click the checkout action to continue.
+
+STEP 5: CHECKOUT
+1. On /checkout, verify the order overview and total.
+2. The site checks if any product requires a prescription.
+3. Click Continue to move to the address step.
+
+STEP 6: ADDRESS SELECTION
+1. Enter the delivery address information.
+2. Continue to the next step.
+3. The app creates the order from the cart data.
+
+STEP 7A: FLOW WITHOUT PRESCRIPTION
+1. If the selected medicines do not require a prescription, the order
+   moves toward payment.
+2. Open the payment page from the order flow.
+3. Select a payment method and complete the order.
+
+STEP 7B: FLOW WITH PRESCRIPTION
+1. If at least one item requires a prescription, open the upload step.
+2. Choose a PDF or image file.
+3. Click Submit for Approval.
+4. The order status becomes Pending Approval.
+5. Payment remains locked until admin approval is completed.
+
+LOGIN AND SIGNUP
+1. Open /login to activate a customer session.
+2. Enter name and email, then click Login.
+3. Open /signup if you want to create a new demo account.
+4. After login, use the account dropdown for My Profile and My Orders.
+
+MY ORDERS PAGE
+The /my-orders page is where the customer tracks orders.
+
+AVAILABLE ORDER ACTIONS
+- Details: open full order details
+- Invoice: print a demo invoice
+- Upload Prescription: shown when required
+- Proceed to Payment: shown when payment is allowed
+- Cancel: available for unpaid and unfulfilled orders
+
+ORDER STATUS GUIDE
+- Pending Prescription: prescription must be uploaded
+- Pending Approval: waiting for admin review
+- Approved: admin approved the prescription
+- Awaiting Payment: ready for payment
+- Paid: payment completed
+- Cancelled: order cancelled or rejected
+
+PAYMENT FLOW
+1. Open /payment from an approved or payment-ready order.
+2. Select one payment method:
+   - UPI
+   - Card
+   - Cash
+   - Net Banking
+3. Click the payment button.
+4. The app records the payment and marks the order as paid.
+
+ADMIN ROUTES
+- /admin or /admin/dashboard   Dashboard overview
+- /admin/products              Product management
+- /admin/add-product           Add a new product
+- /admin/orders                Order monitoring
+- /admin/prescriptions         Prescription approval
+- /admin/payments              Payment list
+- /admin/stock                 Stock management
+- /admin/customers             Customer records
+- /admin/reports               Summary reports
+
+ADMIN DASHBOARD
+The dashboard shows counts for orders, pending prescriptions, products,
+customers, and payments. It is the main summary screen.
+
+ADMIN PRESCRIPTION APPROVAL
+1. Open /admin/prescriptions.
+2. Review uploaded prescription entries.
+3. Click Approve to unlock customer payment.
+4. Click Reject to stop the order.
+5. The customer order status updates immediately.
+
+ADMIN PRODUCT MANAGEMENT
+1. Open /admin/products.
+2. Use Edit to update product data.
+3. Use Delete to remove a product from the catalogue.
+4. Open /admin/add-product to create a new product.
+5. Product changes appear instantly in customer pages.
+
+ADMIN STOCK MANAGEMENT
+1. Open /admin/stock.
+2. Review low-stock alerts.
+3. Enter the updated quantity.
+4. Click Update Stock to save the new value.
+
+ADMIN REPORTS
+The reports page shows summary values for:
+- Revenue
+- Total orders
+- Inventory units
+
+RECOMMENDED LIVE DEMO SCRIPT
+1. Start on the home page.
+2. Go to /products and add items to cart.
+3. Include one prescription-required product.
+4. Complete checkout and upload a prescription.
+5. Show /my-orders and explain why payment is locked.
+6. Open /admin/prescriptions and approve the upload.
+7. Return to the customer order and complete payment.
+8. Finish on the dashboard or reports page to show updates.
+
+TROUBLESHOOTING
+- If a direct URL shows 404 on deployment, confirm SPA rewrites exist.
+- If payment is disabled, the order likely still needs approval.
+- If My Orders is empty, login first and create an order.
+- If data looks wrong, clear local storage and reload the app.
+- If the admin area is not visible in the navbar, open admin URLs
+  manually in the browser address bar.
+
+SUMMARY
+The best way to work on this site is to treat it as one connected demo:
+customer actions create data, and admin actions complete the flow.
+This makes it useful for presentations, testing, and process walkthroughs.
