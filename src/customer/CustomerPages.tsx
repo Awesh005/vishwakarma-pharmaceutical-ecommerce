@@ -1,0 +1,12 @@
+export const Home = () => <div>Home</div>;
+export const Products = () => <div>Products</div>;
+export const ProductDetails = () => <div>ProductDetails</div>;
+export const Cart = () => <div>Cart</div>;
+export const Checkout = () => <div>Checkout</div>;
+export const Address = () => <div>Address</div>;
+export const PrescriptionUpload = () => <div>PrescriptionUpload</div>;
+export const OrderReview = () => <div>OrderReview</div>;
+export const WaitingForAdminApproval = () => <div>WaitingForAdminApproval</div>;
+export const Payment = () => <div>Payment</div>;
+export const OrderSuccess = () => <div>OrderSuccess</div>;
+export const Orders = () => <div>Orders</div>;
