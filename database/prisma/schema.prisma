@@ -1,0 +1,97 @@
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Customer {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  phone     String?
+  address   String?
+  role      String   @default("customer") // "customer" | "admin"
+  password  String
+  joinedAt  DateTime @default(now())
+
+  orders    Order[]
+}
+
+model Product {
+  id                   String   @id @default(uuid())
+  name                 String
+  medicineCode         String   @unique
+  category             String
+  bottleSize           String
+  price                Float
+  description          String   @db.Text
+  prescriptionRequired Boolean  @default(false)
+  stock                Int      @default(0)
+  image                String   @db.Text
+  gallery              String?  @db.Text // JSON array stored as string
+
+  orderItems           OrderItem[]
+}
+
+model Order {
+  id               String      @id @default(uuid())
+  orderNumber      String      @unique
+  customerId       String?
+  customer         Customer?   @relation(fields: [customerId], references: [id])
+  subtotal         Float
+  discountRate     Float       @default(0)
+  total            Float
+  status           String      @default("Draft")
+  address          String      @db.Text
+  notes            String?     @db.Text
+  trackingNumber   String?
+  courierName      String?
+  shippedAt        DateTime?
+  deliveredAt      DateTime?
+  estimatedDelivery DateTime?
+  prescriptionId   String?
+  createdAt        DateTime    @default(now())
+  updatedAt        DateTime    @updatedAt
+
+  items            OrderItem[]
+  prescription     Prescription?
+  payment          Payment?
+}
+
+model OrderItem {
+  id        Int     @id @default(autoincrement())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id])
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  quantity  Int
+  unitPrice Float
+}
+
+model Prescription {
+  id         String   @id @default(uuid())
+  orderId    String   @unique
+  order      Order    @relation(fields: [orderId], references: [id])
+  fileName   String
+  imageUrl   String   @db.Text
+  status     String   @default("Pending Approval")
+  uploadedAt DateTime @default(now())
+}
+
+model Payment {
+  id                 String   @id @default(uuid())
+  orderId            String   @unique
+  order              Order    @relation(fields: [orderId], references: [id])
+  amount             Float
+  method             String   // UPI | Card | Cash | Net Banking
+  razorpayOrderId    String?
+  razorpayPaymentId  String?
+  razorpaySignature  String?
+  status             String   @default("Pending")
+  paidAt             DateTime?
+  createdAt          DateTime @default(now())
+}
